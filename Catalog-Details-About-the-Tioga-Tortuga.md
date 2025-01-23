@@ -1,0 +1,1 @@
+This was our real intro to the Getaway and the Hobie Family of boats in general. Let's capture every detail about the boat because it was a little modified by the time we got it and understanding its difference from a baseline boat would be a strong tool to understand any implicit bias we may have based on our experience being weighted so hard toward that specific boat
